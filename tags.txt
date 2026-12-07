@@ -1,0 +1,2 @@
+nwr/amenity=hospital,clinic
+nwr/healthcare=hospital,clinic
